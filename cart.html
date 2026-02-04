@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cart — Kalka Shop</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,600;0,9..40,700&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="header">
+    <a href="index.html" class="logo">Kalka Shop</a>
+    <div class="header-actions">
+      <button type="button" class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+        <span class="icon-sun">☀</span>
+        <span class="icon-moon">☽</span>
+      </button>
+      <a href="index.html" class="cart-link back-link">← Continue Shopping</a>
+    </div>
+  </header>
+
+  <main class="main cart-main">
+    <h1 class="page-title">Your Cart</h1>
+
+    <div class="cart-content" id="cartContent">
+      <div class="cart-items" id="cartItems">
+        <!-- Cart items injected by JS -->
+      </div>
+      <aside class="cart-summary" id="cartSummary">
+        <div class="summary-row">
+          <span>Subtotal</span>
+          <span id="subtotal">₹0.00</span>
+        </div>
+        <div class="coupon-wrap">
+          <input type="text" id="couponCode" placeholder="Coupon code" aria-label="Coupon code">
+          <button type="button" id="applyCoupon">Apply</button>
+        </div>
+        <p class="coupon-message" id="couponMessage"></p>
+        <div class="summary-row discount-row hidden" id="discountRow">
+          <span>Discount</span>
+          <span id="discountAmount">-₹0.00</span>
+        </div>
+        <div class="summary-row total-row">
+          <span>Total</span>
+          <span id="total">₹0.00</span>
+        </div>
+      </aside>
+    </div>
+
+    <div class="empty-cart hidden" id="emptyCart">
+      <p>Your cart is empty.</p>
+      <a href="index.html" class="btn btn-primary">Browse Products</a>
+    </div>
+  </main>
+
+  <script src="js/data.js"></script>
+  <script src="js/cart-storage.js"></script>
+  <script src="js/cart-page.js"></script>
+</body>
+</html>

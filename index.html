@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>E-commerce</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,600;0,9..40,700;1,9..40,400&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="header">
+    <div class="header-left">
+      <a href="index.html" class="logo">EveryThing</a>
+      <nav class="nav-categories" aria-label="Categories">
+        <a href="#" class="nav-cat active" data-category="all">Home</a>
+        <a href="#" class="nav-cat" data-category="Electronics">Electronics</a>
+        <a href="#" class="nav-cat" data-category="Clothing">Clothing</a>
+        <a href="#" class="nav-cat" data-category="Home">Home</a>
+        <a href="#" class="nav-cat" data-category="Sports">Sports</a>
+        <a href="#" class="nav-cat" data-category="Books">Books</a>
+      </nav>
+    </div>
+    <div class="header-actions">
+      <div class="search-wrap">
+        <input type="search" id="search" placeholder="Search products..." aria-label="Search products">
+      </div>
+      <button type="button" class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+        <span class="icon-sun">☀</span>
+        <span class="icon-moon">☽</span>
+      </button>
+      <a href="cart.html" class="cart-link">
+        <span class="cart-icon">🛒</span>
+        <span class="cart-count" id="cartCount">0</span>
+      </a>
+    </div>
+  </header>
+
+  <div class="tagline-for-branding">
+    <span>"All your needs. One place. EveryThing!"</span>
+  </div>
+
+  <section class="carousel carousel-large" id="heroCarousel" aria-label="Featured promotions">
+    <div class="carousel-track-wrap">
+      <div class="carousel-track" id="carouselTrack">
+        <div class="carousel-slide">
+          <img src="https://www.cleverwholesale.com/images/0221804f4baba3b47b4c29598ed4560421345c32.jpg" alt="">
+          <div class="carousel-caption">
+            <h2>Summer Sale</h2>
+            <p>Up to 50% off on selected items</p>
+          </div>
+        </div>
+        <div class="carousel-slide">
+          <img src=" https://i.ytimg.com/vi/LC-CH9Qs54Y/maxresdefault.jpg" alt="">
+          <div class="carousel-caption">
+            <h2>New Arrivals</h2>
+            <p>Discover the latest trends</p>
+          </div>
+        </div>
+        <div class="carousel-slide">
+          <img src="https://d3h2k7ug3o5pb3.cloudfront.net/image/2020-07-02/641fb450-bc01-11ea-acc2-d151811fcc15.png" alt="">
+          <div class="carousel-caption">
+            <h2>Free Shipping</h2>
+            <p>On orders over $75</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <button type="button" class="carousel-btn carousel-prev" id="carouselPrev" aria-label="Previous slide">‹</button>
+    <button type="button" class="carousel-btn carousel-next" id="carouselNext" aria-label="Next slide">›</button>
+    <div class="carousel-dots" id="carouselDots"></div>
+  </section>
+
+  <section class="featured-section" id="featuredSection" aria-label="Featured products">
+    <h2 class="featured-title">Featured</h2>
+    <div class="featured-wrap">
+      <button type="button" class="carousel-btn carousel-prev featured-prev" id="featuredPrev" aria-label="Previous">‹</button>
+      <div class="featured-track-wrap">
+        <div class="featured-track" id="featuredTrack"></div>
+      </div>
+      <button type="button" class="carousel-btn carousel-next featured-next" id="featuredNext" aria-label="Next">›</button>
+    </div>
+  </section>
+
+  <main class="main" id="mainProducts">
+    <section class="products" id="products">
+      <!-- Products injected by JS -->
+    </section>
+    <p class="no-results hidden" id="noResults">No products match your search or filter.</p>
+  </main>
+
+  <script src="js/data.js"></script>
+  <script src="js/cart-storage.js"></script>
+  <script src="js/index.js"></script>
+</body>
+</html>
